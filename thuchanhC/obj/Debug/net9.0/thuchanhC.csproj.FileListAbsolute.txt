@@ -1,0 +1,14 @@
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\bin\Debug\net9.0\thuchanhC.exe
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\bin\Debug\net9.0\thuchanhC.deps.json
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\bin\Debug\net9.0\thuchanhC.runtimeconfig.json
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\bin\Debug\net9.0\thuchanhC.dll
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\bin\Debug\net9.0\thuchanhC.pdb
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.AssemblyInfoInputs.cache
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.AssemblyInfo.cs
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.csproj.CoreCompileInputs.cache
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.dll
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\refint\thuchanhC.dll
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.pdb
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\thuchanhC.genruntimeconfig.cache
+C:\Users\quach\RiderProjects\thuchanhC\thuchanhC\obj\Debug\net9.0\ref\thuchanhC.dll
